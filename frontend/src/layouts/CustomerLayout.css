@@ -1,0 +1,363 @@
+.gp-customer-app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream, #f7f7f2);
+}
+
+.gp-site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+}
+
+.gp-announcement {
+  min-height: 32px;
+  padding: 0 max(32px, calc((100% - 1240px) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #173d2b;
+  color: rgba(255, 255, 255, .84);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+}
+
+.gp-announcement-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #d9e4d3;
+}
+
+.gp-navigation-wrap {
+  border-bottom: 1px solid #e7e9e3;
+}
+
+.gp-navigation-inner {
+  width: min(1240px, calc(100% - 64px));
+  min-height: 78px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+.gp-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.gp-brand-symbol {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: #173d2b;
+  color: #fff;
+  font-family: var(--font-heading, 'Manrope', sans-serif);
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.gp-brand-wordmark {
+  color: #173d2b;
+  font-family: var(--font-heading, 'Manrope', sans-serif);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -.9px;
+}
+
+.gp-brand-wordmark span {
+  color: #83947a;
+  font-weight: 600;
+}
+
+.gp-main-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 30px;
+}
+
+.gp-nav-links,
+.gp-nav-actions {
+  display: flex;
+  align-items: center;
+}
+
+.gp-nav-links {
+  gap: 32px;
+  margin-left: auto;
+}
+
+.gp-nav-links > a,
+.gp-sign-in {
+  color: #586258;
+  font-size: 12px;
+  font-weight: 600;
+  transition: color .18s ease;
+}
+
+.gp-nav-links > a:hover,
+.gp-nav-links > a.active,
+.gp-sign-in:hover {
+  color: #286343;
+}
+
+.gp-nav-actions {
+  gap: 24px;
+  margin-left: 14px;
+}
+
+.gp-sign-in {
+  color: #173d2b;
+}
+
+.gp-get-started {
+  min-height: 43px;
+  padding: 0 17px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #173d2b;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  transition: background .18s ease;
+}
+
+.gp-get-started:hover {
+  background: #286343;
+}
+
+.gp-mobile-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5e8e1;
+  background: #fff;
+  color: #173d2b;
+}
+
+.gp-customer-main {
+  flex: 1;
+  min-height: 65vh;
+}
+
+.gp-site-footer {
+  background: #112d20;
+  color: #fff;
+}
+
+.gp-footer-main {
+  width: min(1240px, calc(100% - 64px));
+  margin: 0 auto;
+  padding: 58px 0 48px;
+  display: grid;
+  grid-template-columns: minmax(260px, 1.6fr) 1fr 1fr;
+  gap: 70px;
+}
+
+.gp-footer-brand .gp-brand-symbol {
+  background: #fff;
+  color: #173d2b;
+}
+
+.gp-footer-brand .gp-brand-wordmark {
+  color: #fff;
+}
+
+.gp-footer-brand .gp-brand-wordmark span {
+  color: #c0d2ac;
+}
+
+.gp-footer-intro > p {
+  max-width: 330px;
+  margin: 22px 0 20px;
+  color: rgba(255, 255, 255, .65);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.gp-footer-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c0d2ac;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.gp-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.gp-footer-column h2 {
+  margin: 4px 0 8px;
+  color: #fff;
+  font-family: var(--font-heading, 'Manrope', sans-serif);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gp-footer-column a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, .65);
+  font-size: 11px;
+  transition: color .18s ease;
+}
+
+.gp-footer-column a:hover {
+  color: #fff;
+}
+
+.gp-footer-bottom {
+  width: min(1240px, calc(100% - 64px));
+  min-height: 58px;
+  margin: 0 auto;
+  padding: 17px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid rgba(255, 255, 255, .14);
+  color: rgba(255, 255, 255, .5);
+  font-size: 10px;
+}
+
+@media (max-width: 950px) {
+  .gp-navigation-inner {
+    width: calc(100% - 40px);
+    gap: 20px;
+  }
+
+  .gp-nav-links {
+    gap: 20px;
+  }
+
+  .gp-main-navigation {
+    gap: 18px;
+  }
+
+  .gp-nav-actions {
+    gap: 16px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .gp-announcement {
+    min-height: 30px;
+    padding: 0 20px;
+    font-size: 8px;
+    letter-spacing: .8px;
+  }
+
+  .gp-navigation-inner {
+    min-height: 68px;
+  }
+
+  .gp-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .gp-main-navigation {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 12px 20px 22px;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    background: #fff;
+    border-bottom: 1px solid #e7e9e3;
+  }
+
+  .gp-main-navigation.is-open {
+    display: flex;
+  }
+
+  .gp-nav-links {
+    margin: 0;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .gp-nav-links > a {
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0e9;
+  }
+
+  .gp-nav-actions {
+    margin-top: 18px;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .gp-footer-main {
+    width: calc(100% - 40px);
+    padding: 44px 0 36px;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 25px;
+  }
+
+  .gp-footer-intro {
+    grid-column: 1 / -1;
+  }
+
+  .gp-footer-bottom {
+    width: calc(100% - 40px);
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 420px) {
+  .gp-announcement {
+    padding: 0 13px;
+    font-size: 7px;
+  }
+
+  .gp-announcement-location {
+    gap: 4px;
+  }
+
+  .gp-navigation-inner {
+    width: calc(100% - 26px);
+  }
+
+  .gp-brand-wordmark {
+    font-size: 17px;
+  }
+
+  .gp-footer-main {
+    width: calc(100% - 32px);
+    gap: 30px 18px;
+  }
+
+  .gp-footer-bottom {
+    width: calc(100% - 32px);
+  }
+}
